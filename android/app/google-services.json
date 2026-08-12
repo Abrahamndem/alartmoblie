@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211748896597",
+    "project_id": "alarttrade",
+    "storage_bucket": "alarttrade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211748896597:android:dec6776f2cf53aade0f9dc",
+        "android_client_info": {
+          "package_name": "com.alarttrade.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr8f-aFGNPxZPl9aiVaxNfBVGVReYihlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

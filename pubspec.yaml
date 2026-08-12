@@ -1,0 +1,34 @@
+name: alarttrade
+description: "Alarttrade — 4H MA Scanner & Smart Watchlist for crypto trading setups."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.1
+  dio: ^5.4.3+1
+  google_fonts: ^6.2.1
+  webview_flutter: ^4.14.1
+  webview_flutter_web: ^0.2.3+4
+  audioplayers: ^6.1.0
+  syncfusion_flutter_charts: ^26.1.41
+  flutter_local_notifications: ^17.2.3
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.2
+  web_socket_channel: ^2.4.0
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
